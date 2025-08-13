@@ -1,0 +1,185 @@
+
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ไขควงไฟ • Starter</title>
+  <meta name="description" content="เว็บสตาร์ทเตอร์สำหรับหัวข้อไขควงไฟ พร้อมโครงสร้าง SEO และส่วนสินค้าแนะนำ (แก้ลิงก์ affiliate ได้)">
+  <style>
+    :root { --fg:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#0ea5e9; --bg:#ffffff; }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Thai', Arial, sans-serif; color:var(--fg); background: linear-gradient(#fff,#f8fafc); }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+    header { position: sticky; top: 0; background: rgba(255,255,255,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 50; }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding: 12px 0; }
+    .brand { display:flex; gap:10px; align-items:center; font-weight:700; }
+    .brand svg { width:24px; height:24px; }
+    nav a { margin-left:14px; color:var(--accent); text-decoration:none; }
+    .hero { display:grid; gap:24px; grid-template-columns: 1.1fr .9fr; padding-top: 20px; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 1fr; } }
+    h1 { font-size: 34px; line-height: 1.2; margin: 0; }
+    h2 { font-size: 24px; margin: 0 0 12px 0; }
+    .muted { color: var(--muted); }
+    .badge { display:inline-flex; gap:6px; align-items:center; background:#ecfeff; color:#0369a1; border:1px solid #bae6fd; border-radius:999px; padding:6px 10px; font-size:12px; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:16px; padding:16px; }
+    .grid { display:grid; gap:16px; }
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+    @media (max-width: 900px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+    .product { border:1px solid var(--border); border-radius:16px; padding:12px; }
+    .product .top { display:flex; justify-content:space-between; align-items:center; }
+    .btn { display:inline-block; background:#0f172a; color:#fff; text-decoration:none; border-radius:14px; padding:10px 14px; }
+    footer { border-top:1px solid var(--border); padding:32px 0; margin-top:32px; }
+    .illus { width:100%; height:auto; border:1px solid var(--border); border-radius:16px; background:#f1f5f9; }
+    .small { font-size:12px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ไขควงไฟ • Starter",
+    "url": "https://example.github.io/screwdriver",
+    "inLanguage": "th-TH",
+    "description": "โครงเว็บสตาร์ทเตอร์สำหรับบทความ/รีวิวไขควงไฟ",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://example.github.io/screwdriver/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path fill="#0f172a" d="M28 2l-6 20h10L22 62l20-28H34l10-20z"/></svg>
+        <span>ไขควงไฟ • Starter</span>
+      </div>
+      <nav>
+        <a href="#types">ประเภท</a>
+        <a href="#guide">เลือกซื้อ</a>
+        <a href="#safety">ความปลอดภัย</a>
+        <a href="#products">สินค้า</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>เริ่มต้นเว็บ “ไขควงไฟ” แบบง่ายที่สุด</h1>
+        <p class="muted">โครงสร้างพร้อมใช้สำหรับ GitHub Pages: รองรับมือถือ, SEO เบื้องต้น, ส่วนสินค้าแนะนำ (ใส่ลิงก์ affiliate ได้)</p>
+        <div class="badge">แก้เนื้อหาได้ทันทีในไฟล์เดียว</div>
+      </div>
+      <svg class="illus" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#eef2ff"/>
+            <stop offset="100%" stop-color="#f1f5f9"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="598" height="318" fill="url(#g)" rx="18" stroke="#e2e8f0"/>
+        <rect x="40" y="220" width="240" height="56" rx="12" fill="#0f172a"/>
+        <text x="56" y="256" fill="#fff" font-size="20" font-family="sans-serif">ตัวอย่างภาพประกอบ (SVG)</text>
+      </svg>
+    </section>
+
+    <section id="types" style="margin-top:32px">
+      <h2>ประเภทของไขควงไฟ</h2>
+      <div class="grid grid-3" style="margin-top:12px">
+        <div class="card">
+          <h3>ไขควงทดสอบไฟ (Tester)</h3>
+          <p class="small">ตรวจว่ามีไฟหรือไม่ เหมาะงานบ้านเบื้องต้น</p>
+          <ul class="small"><li>ช่วงแรงดัน 12–250V</li><li>ไฟแสดงผล/LED</li><li>ด้ามฉนวน</li></ul>
+        </div>
+        <div class="card">
+          <h3>มัลติมิเตอร์แบบไขควง</h3>
+          <p class="small">วัด AC/DC, Continuity, มีเสียงเตือน</p>
+          <ul class="small"><li>หน้าจอแสดงผล</li><li>ไฟส่องสว่าง</li><li>โหมดหลายแบบ</li></ul>
+        </div>
+        <div class="card">
+          <h3>ไขควงไฟฟ้าไร้สาย</h3>
+          <p class="small">ขันน๊อตเร็ว เหมาะงานประกอบ/บำรุงรักษา</p>
+          <ul class="small"><li>แรงบิด 3–6 Nm</li><li>ชาร์จ USB-C</li><li>ชุดบิตหลากขนาด</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" style="margin-top:32px">
+      <h2>วิธีเลือกซื้อ (สั้น ๆ)</h2>
+      <div class="grid grid-2" style="margin-top:12px">
+        <div class="card">
+          <h3>ดูสเปก</h3>
+          <ul>
+            <li><strong>แรงดันใช้งาน</strong> ให้ครอบคลุมงาน</li>
+            <li><strong>มาตรฐาน</strong> CE / CAT II/III</li>
+            <li><strong>ด้ามฉนวน</strong> กันไฟช็อต</li>
+            <li><strong>ไฟ/จอ</strong> ช่วยทำงานในที่มืด</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>ถามตัวเองก่อนซื้อ</h3>
+          <ol>
+            <li>ใช้เช็กไฟ วัดค่า หรือขันน๊อต?</li>
+            <li>ต้องการกันน้ำ/ฝุ่นไหม?</li>
+            <li>มีประกัน/ศูนย์ในไทยหรือเปล่า?</li>
+            <li>มีรีวิวผู้ใช้จริงหรือยัง?</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" style="margin-top:32px">
+      <h2>ความปลอดภัยต้องมาก่อน</h2>
+      <div class="card" style="margin-top:12px">
+        <ul>
+          <li>ปิดเบรกเกอร์ก่อนเริ่มงาน</li>
+          <li>ใช้เครื่องมือที่มีฉนวนคุณภาพ</li>
+          <li>ทดสอบบนจุดที่รู้ว่ามีไฟก่อนใช้งานจริง</li>
+          <li>สวมถุงมือ/รองเท้ายางทำงานไฟฟ้า</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="products" style="margin-top:32px">
+      <h2>สินค้าแนะนำ (แก้ลิงก์เป็นร้าน/affiliate ได้)</h2>
+      <div id="prod" class="grid grid-3" style="margin-top:12px"></div>
+      <p class="small muted" style="margin-top:8px">*ข้อมูลตัวอย่าง — คุณเปลี่ยนชื่อ/ราคา/ลิงก์ได้</p>
+    </section>
+
+    <section id="faq" style="margin-top:32px">
+      <h2>FAQ</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card"><h3>Tester ใช้แทนมัลติมิเตอร์ได้ไหม?</h3><p class="small">ใช้ตรวจว่ามีไฟหรือไม่มีไฟได้ แต่ไม่ควรใช้วัดค่าละเอียด</p></div>
+        <div class="card"><h3>แรงบิดไขควงไร้สายควรเลือกเท่าไร?</h3><p class="small">งานเฟอร์นิเจอร์ทั่วไป 3–6 Nm เพียงพอ</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container small muted">© 2025 ไขควงไฟ • Starter</div></footer>
+
+  <script>
+    // สินค้าตัวอย่าง — แก้ไขที่นี่ได้เลย
+    const products = [
+      {name:"ไขควงทดสอบไฟ", brand:"VoltCheck 250", price:"฿79–129", url:"#"},
+      {name:"ไขควงมัลติมิเตอร์", brand:"SmartProbe X", price:"฿4xx–7xx", url:"#"},
+      {name:"ไขควงไร้สาย", brand:"TorqueGo 5Nm", price:"฿9xx–1,5xx", url:"#"},
+    ];
+    const grid = document.getElementById('prod');
+    products.forEach(p => {
+      const el = document.createElement('div');
+      el.className = 'product';
+      el.innerHTML = \`
+        <div class="top"><div><strong>\${p.name}</strong><div class="small muted">\${p.brand}</div></div>
+        <span class="badge">ตัวอย่าง</span></div>
+        <div class="small muted" style="margin-top:6px">ราคา: \${p.price}</div>
+        <div style="margin-top:10px"><a class="btn" href="\${p.url}" target="_blank" rel="nofollow sponsored">ซื้อ/ดูเพิ่มเติม</a></div>
+      \`;
+      grid.appendChild(el);
+    });
+  </script>
+</body>
+</html>
